@@ -11,6 +11,11 @@ companion-only edit bumps the **patch**.
 
 ## [Unreleased]
 
+- `README.md` rewritten in plain language, with a real finding from a public run, the
+  current limits, and a note that the package has not been run against the 2026-07-28
+  Model Context Protocol revision. `examples/README.md` points to `shelltutor` at its
+  current address. No authority-text or companion change.
+
 ## [1.5.0] - 2026-06-10
 
 Cuts **Agentic Architecture Audit Specification v3.5** (was v3.4) and **Project Profile
